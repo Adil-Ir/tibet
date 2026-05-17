@@ -1,25 +1,32 @@
 "use client";
 
+import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useCart } from '@/context/CartContext';
 
 export default function Header() {
   const { totalItems, toggleCart } = useCart();
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200/50 bg-white/70 backdrop-blur-xl dark:border-slate-800/50 dark:bg-slate-950/70 shadow-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-slate-800 to-slate-950 text-white dark:from-cyan-500 dark:to-cyan-700 shadow-lg group-hover:scale-105 transition-transform duration-300">
-            <span className="font-bold text-xl tracking-tighter">T</span>
+          <div className="relative h-10 w-28 group-hover:scale-105 transition-transform duration-300">
+            <Image
+              src="/images/logo.png"
+              alt="Tibet Store Logo"
+              fill
+              className="object-contain filter drop-shadow-md"
+              sizes="112px"
+            />
           </div>
-          <span className="font-bold tracking-tight text-xl text-slate-900 dark:text-white bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-600 dark:from-white dark:to-slate-300">
-            Tibet Store
-          </span>
+
         </Link>
-        
-        {/* Navigation */}
+
+        {/* Navigation - Desktop */}
         <nav className="hidden space-x-8 md:flex">
           <Link href="/" className="text-sm font-semibold text-slate-600 transition-colors hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400">
             Home
@@ -32,11 +39,12 @@ export default function Header() {
           </Link>
         </nav>
 
-        {/* Cart Icon */}
-        <div className="flex items-center">
-          <button 
+        {/* Right side buttons */}
+        <div className="flex items-center gap-4">
+          {/* Cart Icon */}
+          <button
             onClick={toggleCart}
-            aria-label="Cart" 
+            aria-label="Cart"
             className="relative p-2 text-slate-600 transition-colors hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400"
           >
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="h-6 w-6">
@@ -48,8 +56,37 @@ export default function Header() {
               </span>
             )}
           </button>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            className="md:hidden p-2 text-slate-600 dark:text-slate-400"
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6">
+              {isMobileMenuOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              )}
+            </svg>
+          </button>
         </div>
       </div>
+
+      {/* Mobile Navigation Menu */}
+      {isMobileMenuOpen && (
+        <div className="md:hidden border-t border-slate-200/50 dark:border-slate-800/50 bg-white dark:bg-slate-950 px-6 py-4 space-y-4">
+          <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="block text-base font-semibold text-slate-900 dark:text-white hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">
+            Home
+          </Link>
+          <Link href="/shop" onClick={() => setIsMobileMenuOpen(false)} className="block text-base font-semibold text-slate-900 dark:text-white hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">
+            Shop
+          </Link>
+          <Link href="/about" onClick={() => setIsMobileMenuOpen(false)} className="block text-base font-semibold text-slate-900 dark:text-white hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">
+            About
+          </Link>
+        </div>
+      )}
     </header>
   );
 }

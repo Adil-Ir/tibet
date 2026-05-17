@@ -31,9 +31,9 @@ export default function ProductCard({ product }: { product: Product }) {
         <p className="text-sm text-slate-600 dark:text-slate-400 mb-8 flex-1 leading-relaxed">
           {product.description}
         </p>
-        <button 
+        <button
           onClick={() => addToCart(product)}
-          className="w-full rounded-xl bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:bg-slate-800 hover:shadow-lg dark:bg-cyan-500 dark:text-slate-950 dark:hover:bg-cyan-400 dark:hover:shadow-cyan-500/25 active:scale-[0.98]"
+          className="w-full rounded-xl bg-blue-500 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:bg-blue-600 hover:shadow-lg dark:bg-cyan-500 dark:text-slate-950 dark:hover:bg-cyan-400 dark:hover:shadow-cyan-500/25 active:scale-[0.98]"
         >
           Add to Cart
         </button>

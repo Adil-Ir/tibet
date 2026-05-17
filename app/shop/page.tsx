@@ -2,14 +2,15 @@ import ProductList from "@/components/ProductList";
 
 export default function ShopPage() {
   return (
-    <div className="flex-1 w-full bg-white dark:bg-black">
-      <div className="border-b border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900">
-        <div className="mx-auto max-w-7xl px-6 py-16 sm:py-24 lg:px-8 text-center">
-          <h1 className="text-4xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-5xl">
-            All Products
+    <div className="flex-1 w-full bg-slate-50 dark:bg-slate-950">
+      <div className="relative border-b border-slate-200/50 dark:border-slate-800/50 bg-slate-100 dark:bg-slate-900 overflow-hidden">
+        <div className="absolute inset-0 opacity-10 dark:opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-cyan-500 via-transparent to-transparent" />
+        <div className="relative mx-auto max-w-7xl px-6 py-20 sm:py-28 lg:px-8 text-center z-10">
+          <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
+            The Collection
           </h1>
-          <p className="mt-4 max-w-xl mx-auto text-zinc-600 dark:text-zinc-400">
-            Browse our complete collection of high-quality gear.
+          <p className="mt-4 max-w-xl mx-auto text-lg text-slate-600 dark:text-slate-300">
+            Browse our complete collection of high-quality gear crafted for the modern explorer.
           </p>
         </div>
       </div>

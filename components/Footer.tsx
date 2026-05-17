@@ -1,21 +1,23 @@
+import Link from 'next/link';
+
 export default function Footer() {
   return (
-    <footer className="border-t border-zinc-200 bg-white dark:border-zinc-800 dark:bg-black mt-auto">
+    <footer className="border-t border-slate-200/50 bg-white/50 backdrop-blur-sm dark:border-slate-800/50 dark:bg-slate-950/50 mt-auto">
       <div className="mx-auto max-w-7xl px-6 py-12 md:flex md:items-center md:justify-between">
         <div className="flex justify-center space-x-6 md:order-2">
-          <a href="#" className="text-zinc-400 hover:text-zinc-500 dark:hover:text-zinc-300">
+          <Link href="/terms" className="text-sm font-medium text-slate-500 hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors">
             Terms
-          </a>
-          <a href="#" className="text-zinc-400 hover:text-zinc-500 dark:hover:text-zinc-300">
+          </Link>
+          <Link href="/privacy" className="text-sm font-medium text-slate-500 hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors">
             Privacy
-          </a>
-          <a href="#" className="text-zinc-400 hover:text-zinc-500 dark:hover:text-zinc-300">
+          </Link>
+          <Link href="/contact" className="text-sm font-medium text-slate-500 hover:text-cyan-600 dark:text-slate-400 dark:hover:text-cyan-400 transition-colors">
             Contact
-          </a>
+          </Link>
         </div>
         <div className="mt-8 md:order-1 md:mt-0">
-          <p className="text-center text-xs leading-5 text-zinc-500 dark:text-zinc-400">
-            &copy; {new Date().getFullYear()} Tibet Store. All rights reserved.
+          <p className="text-center text-sm leading-5 text-slate-500 dark:text-slate-400">
+            &copy; {new Date().getFullYear()} Tibet Store. Designed for the peaks.
           </p>
         </div>
       </div>

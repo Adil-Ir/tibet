@@ -1,8 +1,9 @@
 import Image from "next/image";
+import Newsletter from "@/components/Newsletter";
 
 export default function AboutPage() {
   return (
-    <div className="flex-1 w-full bg-slate-50 dark:bg-slate-950 relative overflow-hidden">
+    <div className="flex-1 w-full bg-slate-50 dark:bg-slate-950 relative overflow-hidden flex flex-col">
       {/* Background elements */}
       <div className="absolute inset-x-0 top-0 -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[-20rem]">
         <div className="relative left-1/2 -z-10 aspect-[1155/678] w-[36.125rem] max-w-none -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-cyan-500 to-slate-800 opacity-20 sm:left-[calc(50%-40rem)] sm:w-[72.1875rem]" />
@@ -47,7 +48,86 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+
+        {/* Existing Core Values */}
+        <div className="mt-32 pt-16 border-t border-slate-200/50 dark:border-slate-800/50">
+          <div className="mx-auto max-w-2xl lg:mx-0">
+            <h2 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Our Core Values</h2>
+            <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-400">
+              Every decision we make is guided by these principles.
+            </p>
+          </div>
+          <dl className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 text-base leading-7 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+            <div>
+              <dt className="font-semibold text-slate-900 dark:text-white">Sustainability First</dt>
+              <dd className="mt-1 text-slate-600 dark:text-slate-400">We prioritize recycled materials and ethical manufacturing processes to minimize our footprint.</dd>
+            </div>
+            <div>
+              <dt className="font-semibold text-slate-900 dark:text-white">Uncompromising Quality</dt>
+              <dd className="mt-1 text-slate-600 dark:text-slate-400">If a product isn't tough enough for the Himalayas, it's not tough enough for our store.</dd>
+            </div>
+            <div>
+              <dt className="font-semibold text-slate-900 dark:text-white">Community Driven</dt>
+              <dd className="mt-1 text-slate-600 dark:text-slate-400">We support local climbing communities and environmental conservation initiatives globally.</dd>
+            </div>
+          </dl>
+        </div>
+
+        {/* New Section 1: Our History / Timeline */}
+        <div className="mt-32 pt-16 border-t border-slate-200/50 dark:border-slate-800/50">
+          <div className="mx-auto max-w-2xl lg:mx-0">
+            <h2 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Our Journey</h2>
+            <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-400">
+              From a small basecamp tent to a global brand.
+            </p>
+          </div>
+          <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 overflow-hidden lg:mx-0 lg:max-w-none lg:grid-cols-4">
+            {[
+              { year: "2015", title: "The First Ascents", desc: "Started by two friends out of a garage after a successful summit." },
+              { year: "2018", title: "Flagship Gear", desc: "Launched our signature jacket which won 3 industry awards." },
+              { year: "2021", title: "Global Reach", desc: "Expanded shipping to over 50 countries, opening our first retail store." },
+              { year: "2024", title: "Carbon Neutral", desc: "Achieved 100% carbon neutral operations across our entire supply chain." },
+            ].map((item, index) => (
+              <div key={index} className="flex flex-col border-l border-cyan-500/30 pl-6 dark:border-cyan-500/20">
+                <time className="text-sm font-semibold leading-6 text-cyan-600 dark:text-cyan-400">{item.year}</time>
+                <div className="mt-2 text-lg font-bold leading-8 text-slate-900 dark:text-white">{item.title}</div>
+                <div className="mt-1 text-base leading-7 text-slate-600 dark:text-slate-400">{item.desc}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* New Section 2: Meet the Founders */}
+        <div className="mt-32 pt-16 border-t border-slate-200/50 dark:border-slate-800/50">
+          <div className="mx-auto max-w-2xl lg:mx-0 text-center mx-auto">
+            <h2 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl text-center">Meet the Founders</h2>
+            <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-400 text-center">
+              The visionaries who started it all.
+            </p>
+          </div>
+          <ul className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+            <li className="flex flex-col items-center text-center">
+              <div className="h-40 w-40 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center border-4 border-white shadow-xl dark:border-slate-900 text-3xl font-bold text-slate-400">
+                EL
+              </div>
+              <h3 className="mt-6 text-xl font-bold leading-7 tracking-tight text-slate-900 dark:text-white">Elena Rostova</h3>
+              <p className="text-sm leading-6 text-cyan-600 dark:text-cyan-400">Co-Founder / Head of Design</p>
+              <p className="mt-4 text-base text-slate-600 dark:text-slate-400">Elena brings 15 years of technical apparel design experience and has summited 4 of the Seven Summits.</p>
+            </li>
+            <li className="flex flex-col items-center text-center">
+              <div className="h-40 w-40 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center border-4 border-white shadow-xl dark:border-slate-900 text-3xl font-bold text-slate-400">
+                JM
+              </div>
+              <h3 className="mt-6 text-xl font-bold leading-7 tracking-tight text-slate-900 dark:text-white">James Mitchell</h3>
+              <p className="text-sm leading-6 text-cyan-600 dark:text-cyan-400">Co-Founder / Head of Operations</p>
+              <p className="mt-4 text-base text-slate-600 dark:text-slate-400">James is an expert in sustainable supply chains and ensures every product meets our rigorous ethical standards.</p>
+            </li>
+          </ul>
+        </div>
+
       </div>
+
+      <Newsletter />
     </div>
   );
 }

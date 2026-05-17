@@ -1,8 +1,9 @@
 import ProductList from "@/components/ProductList";
+import Newsletter from "@/components/Newsletter";
 
 export default function ShopPage() {
   return (
-    <div className="flex-1 w-full bg-slate-50 dark:bg-slate-950">
+    <div className="flex-1 w-full bg-slate-50 dark:bg-slate-950 flex flex-col">
       <div className="relative border-b border-slate-200/50 dark:border-slate-800/50 bg-slate-100 dark:bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 opacity-10 dark:opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-cyan-500 via-transparent to-transparent" />
         <div className="relative mx-auto max-w-7xl px-6 py-20 sm:py-28 lg:px-8 text-center z-10">
@@ -14,7 +15,10 @@ export default function ShopPage() {
           </p>
         </div>
       </div>
-      <ProductList />
+      <div className="flex-1">
+        <ProductList />
+      </div>
+      <Newsletter />
     </div>
   );
 }

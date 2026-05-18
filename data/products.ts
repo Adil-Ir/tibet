@@ -4,21 +4,24 @@ export interface Product {
   price: string;
   image: string;
   description: string;
+  badge?: string;
 }
 
 export const products: Product[] = [
   {
     id: 1,
-    name: "Tibet Mountain Boots",
-    price: "$120.00",
+    name: "Velvet Rose Lip Tint",
+    price: "$28.00",
     image: "/images/one.jpeg",
-    description: "High quality, durable boots designed for tough terrain and extreme weather conditions."
+    description: "A weightless, buildable tint with a soft matte finish — kiss-proof and pillowy all day. 💋",
+    badge: "Bestseller ✨",
   },
   {
     id: 2,
-    name: "Tibet Wool Jacket",
-    price: "$85.00",
+    name: "Himalayan Glow Serum",
+    price: "$42.00",
     image: "/images/two.jpeg",
-    description: "Warm and cozy authentic wool jacket, perfect for the cold."
-  }
+    description: "Botanical-infused serum for radiant, dewy skin. Lightweight, luxurious, and made to glow. 🌸",
+    badge: "New 💖",
+  },
 ];

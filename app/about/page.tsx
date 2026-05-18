@@ -13,11 +13,11 @@ export default function AboutPage() {
       <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
         <FadeIn delay={0.1}>
           <div className="mx-auto max-w-2xl text-center">
-            <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-6xl bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-500 dark:from-white dark:to-cyan-200">
-              About Tibet Store
+            <h1 className="text-4xl font-extrabold tracking-tight text-rose-900 dark:text-rose-50 sm:text-6xl bg-clip-text text-transparent bg-gradient-to-r from-rose-600 to-fuchsia-500 dark:from-rose-300 dark:to-fuchsia-300">
+              About Tibet Beauty ✨
             </h1>
-            <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">
-              Born from the highest peaks, Tibet Store is dedicated to providing premium quality gear for adventurers and everyday explorers alike.
+            <p className="mt-6 text-lg leading-8 text-rose-800/70 dark:text-rose-200/70">
+              Born from the Himalayas, we blend ancient botanical wisdom with modern cosmetics — so you can glow from summit to city.
             </p>
           </div>
         </FadeIn>

@@ -19,7 +19,7 @@ export default function CartDrawer() {
       {/* Drawer */}
       <div className="fixed inset-y-0 right-0 z-[70] w-full max-w-md bg-white/90 backdrop-blur-xl shadow-2xl dark:bg-slate-950/90 transition-transform transform translate-x-0 flex flex-col h-full border-l border-slate-200/50 dark:border-slate-800/50">
         <div className="flex items-center justify-between p-6 border-b border-slate-200/50 dark:border-slate-800/50">
-          <h2 className="text-xl font-bold text-slate-900 dark:text-white">Your Cart</h2>
+          <h2 className="text-xl font-bold text-rose-900 dark:text-rose-50">Your Beauty Bag 🛍️</h2>
           <button 
             onClick={toggleCart}
             className="p-2 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors"
@@ -33,12 +33,13 @@ export default function CartDrawer() {
         <div className="flex-1 overflow-y-auto p-6">
           {items.length === 0 ? (
             <div className="flex h-full flex-col items-center justify-center text-center">
-              <p className="text-slate-500 dark:text-slate-400">Your cart is currently empty.</p>
+              <p className="text-4xl mb-4" aria-hidden>💄</p>
+              <p className="text-rose-600/80 dark:text-rose-300/80">Your bag is empty — time to treat yourself!</p>
               <button 
                 onClick={toggleCart}
-                className="mt-6 font-semibold text-cyan-600 underline underline-offset-4 dark:text-cyan-400 hover:text-cyan-500 transition-colors"
+                className="mt-6 font-semibold text-fuchsia-600 underline underline-offset-4 dark:text-fuchsia-400 hover:text-rose-500 transition-colors"
               >
-                Continue Shopping
+                Shop Beauty ✨
               </button>
             </div>
           ) : (
@@ -57,7 +58,7 @@ export default function CartDrawer() {
                     <div>
                       <div className="flex justify-between text-base font-semibold text-slate-900 dark:text-white">
                         <h3>{item.name}</h3>
-                        <p className="ml-4 text-cyan-600 dark:text-cyan-400">{item.price}</p>
+                        <p className="ml-4 text-rose-600 dark:text-rose-300">{item.price}</p>
                       </div>
                     </div>
                     <div className="flex flex-1 items-end justify-between text-sm">
@@ -100,8 +101,8 @@ export default function CartDrawer() {
             <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400 mb-6">
               Shipping and taxes calculated at checkout.
             </p>
-            <button className="w-full rounded-xl bg-slate-900 px-6 py-4 text-base font-semibold text-white shadow-md hover:bg-slate-800 hover:shadow-lg dark:bg-cyan-500 dark:text-slate-950 dark:hover:bg-cyan-400 transition-all active:scale-[0.98]">
-              Checkout
+            <button className="w-full rounded-xl bg-gradient-to-r from-rose-500 to-fuchsia-500 px-6 py-4 text-base font-semibold text-white shadow-md hover:from-rose-400 hover:to-fuchsia-400 hover:shadow-lg transition-all active:scale-[0.98]">
+              Checkout 💖
             </button>
           </div>
         )}

@@ -1,18 +1,21 @@
 import { products } from '@/data/products';
 import ProductCard from './ProductCard';
+import { SparkleDivider } from './BeautyDecor';
 
 export default function ProductList() {
   return (
     <section className="mx-auto max-w-7xl px-6 py-16 sm:py-24">
       <div className="mb-12 flex flex-col items-center text-center">
-        <h2 className="text-3xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-4xl">
-          Featured Products
+        <p className="text-2xl mb-2" aria-hidden>💄 ✨ 🌸</p>
+        <h2 className="text-3xl font-bold tracking-tight text-rose-900 dark:text-rose-50 sm:text-4xl">
+          Our Beauty Favorites
         </h2>
-        <p className="mt-4 max-w-xl text-zinc-600 dark:text-zinc-400">
-          Discover our selection of premium quality items made for the extreme and the everyday.
+        <SparkleDivider />
+        <p className="mt-4 max-w-xl text-rose-800/70 dark:text-rose-200/70">
+          Hand-picked essentials for your glow-up routine — skincare, makeup, and little luxuries you&apos;ll adore.
         </p>
       </div>
-      
+
       <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-2">
         {products.map((product) => (
           <ProductCard key={product.id} product={product} />

@@ -12,8 +12,8 @@ const nunitoSans = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Tibet Store",
-  description: "Premium ecommerce store",
+  title: "Tibet Beauty ✨ | Skincare & Cosmetics",
+  description: "Luxury cosmetics and skincare inspired by the Himalayas. Glow up with clean, cruelty-free beauty.",
 };
 
 export default function RootLayout({
@@ -26,7 +26,7 @@ export default function RootLayout({
       lang="en"
       className={`${nunitoSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-50 selection:bg-cyan-500/30">
+      <body className="min-h-full flex flex-col font-sans bg-rose-50/50 text-rose-950 dark:bg-slate-950 dark:text-rose-50 selection:bg-rose-300/40">
         <Providers>
           <Header />
           <CartDrawer />

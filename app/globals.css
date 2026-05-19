@@ -3,10 +3,10 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #fff9fb;
-  --foreground: #4a2038;
-  --rose-glow: #f9a8d4;
-  --blush: #fce7f3;
+  --background: #f0f9ff;
+  --foreground: #0c4a6e;
+  --sky-glow: #7dd3fc;
+  --blush: #e0f2fe;
 }
 
 @theme inline {

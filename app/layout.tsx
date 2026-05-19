@@ -26,7 +26,7 @@ export default function RootLayout({
       lang="en"
       className={`${nunitoSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-rose-50/50 text-rose-950 dark:bg-slate-950 dark:text-rose-50 selection:bg-rose-300/40">
+      <body className="min-h-full flex flex-col font-sans bg-sky-50/50 text-sky-950 dark:bg-slate-950 dark:text-sky-50 selection:bg-sky-300/40">
         <Providers>
           <Header />
           <CartDrawer />
